@@ -1,0 +1,260 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+}
+
+li {
+    list-style: none;
+}
+
+.three {
+    font-size: 150px;
+    font-weight: 900;
+    letter-spacing: -15px;
+    line-height: 0.7;
+    position: absolute;
+    right: 30px;
+}
+
+
+.four {
+    height: 280px;
+    font-size: 70px;
+    line-height: 1.6;
+    writing-mode: vertical-lr;
+    position: absolute;
+    bottom: 0px;
+}
+
+.five {
+    font-size: 35px;
+    font-weight: 300;
+    right: 23vw;
+    position: absolute;
+    line-height: 0.86;
+}
+
+.six {
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.si:nth-child(-n+5) {
+    top: 360px;
+    position: absolute;
+    left: 83vw;
+}
+
+.si:nth-child(n+6):nth-child(-n+10) {
+    position: absolute;
+    top: 360px;    
+    left: 91vw;
+}
+
+.si:nth-child(n+11):nth-child(-n+15) {
+    position: absolute;
+    top: 400px;    
+    left: 91vw;
+}
+
+.si:nth-child(n+16):nth-child(-n+20) {
+    top: 400px;
+    position: absolute;
+    left: 83vw;
+}
+
+.si:nth-child(n+21):nth-child(-n+25) {
+    position: absolute;
+    top: 440px;    
+    left: 91vw;
+}
+
+.si:nth-child(n+26):nth-child(-n+30) {
+    top: 440px;
+    position: absolute;
+    left: 83vw;
+}
+
+.si:nth-child(n+31):nth-child(-n+33) {
+    position: absolute;
+    top: 480px;    
+    left: 91vw;
+}
+
+.seven {
+    font-size: 20px;
+    text-align: right;
+    position: absolute;
+    white-space: normal;
+    width: 1200px;
+    height: 400px;
+    top: 450px;
+}
+
+.seven li {
+    display: inline;
+}
+
+.eight {
+    font-size: 15px;
+    position: absolute;
+    white-space: normal;
+    width: 800px;
+    height: 400px;
+    top: 300px;
+}
+
+.eight li {
+    display: inline;
+}
+
+.ni1 {
+    font-size: 10px;
+    position: absolute;
+    top: 80px;
+}
+
+.ni2 {
+    font-size: 10px;
+    position: absolute;
+    top: 70px;
+}
+
+.ni3 {
+    font-size: 10px;
+    display: inline-block;
+    position: absolute;
+    top: 60px;
+}
+
+.ni4 {
+    font-size: 10px;
+    display: inline-block;
+    position: absolute;
+    top: 50px;
+}
+
+.ten {
+    height: 150px;
+    font-size: 10px;
+    display: inline;
+    position: absolute;
+    top: 100px;
+}
+
+@media screen and (max-width: 1000px) {
+    .three {
+        font-size: 100px;
+    }
+
+    .four {
+        height: 130px;
+        font-size: 40px;
+        line-height: 1.3;
+        position: absolute;
+        top: 120vh;
+    }
+    
+    .five {
+        font-size: 25px;
+        font-weight: 300;
+        position: absolute;
+        top: 300px;
+        right: 0;
+        line-height: 0.86;
+    }
+
+    .six {
+        font-size: 10px;
+        font-weight: 300;
+    }
+
+    .si:nth-child(-n+5) {
+        position: absolute;
+        top: 250px;
+        left: 5vw;
+    }
+    
+    .si:nth-child(n+6):nth-child(-n+10) {
+        position: absolute;
+        top: 250px;
+        left: 18vw;
+    }
+    
+    .si:nth-child(n+11):nth-child(-n+15) {
+        position: absolute;
+        top: 250px;
+        left: 31vw;
+    }
+    
+    .si:nth-child(n+16):nth-child(-n+20) {
+        position: absolute;
+        top: 250px;
+        left: 44vw;
+    }
+    
+    .si:nth-child(n+21):nth-child(-n+25) {
+        position: absolute;
+        top: 250px;
+        left: 57vw;
+    }
+    
+    .si:nth-child(n+26):nth-child(-n+30) {
+        position: absolute;
+        top: 250px;
+        left: 70vw;
+    }
+    
+    .si:nth-child(n+31):nth-child(-n+33) {
+        position: absolute;
+        top: 250px;
+        left: 83vw;
+    }
+
+    .eight {
+        font-size: 10px;
+        width: 80vw;
+        height: 400px;
+        top: 500px;
+    }
+
+    .nine {
+        position: relative;
+        top: 300px;
+        width: 80vw;
+    }
+
+    .ni1 {
+        font-size: 8px;
+    }
+    
+    .ni2 {
+        font-size: 8px;
+    }
+    
+    .ni3 {
+        font-size: 8px;
+    }
+    
+    .ni4 {
+        font-size: 8px;
+    }
+
+    .ten {
+        width: 80vw;
+        height: 150px;
+        font-size: 10px;
+        top: 800px;
+    }
+
+    .seven {
+        font-size: 8px;
+        text-align: right;
+        position: absolute;
+        width: 80vw;
+        top: 850px;
+        right: 20vw;
+    }
+}
